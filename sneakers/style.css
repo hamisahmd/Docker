@@ -1,0 +1,331 @@
+/* =========================
+   GENERAL STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    height: 70px;
+    background-color: #111;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 7%;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ff4d00;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #ff4d00;
+}
+
+.cart {
+    background-color: #ff4d00;
+    padding: 10px 15px;
+    border-radius: 20px;
+}
+
+#cart-count {
+    font-weight: bold;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 500px;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.5)
+        ),
+        url("https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+
+    padding-left: 10%;
+}
+
+.hero-content {
+    color: white;
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.shop-btn {
+    display: inline-block;
+
+    background-color: #ff4d00;
+    color: white;
+
+    text-decoration: none;
+
+    padding: 14px 30px;
+    border-radius: 5px;
+
+    font-weight: bold;
+}
+
+.shop-btn:hover {
+    background-color: #e64300;
+}
+
+
+/* =========================
+   PRODUCTS
+========================= */
+
+.products-section {
+    padding: 70px 7%;
+}
+
+.products-section h2 {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+
+/* Search + Filter */
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.controls input,
+.controls select {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+
+    font-size: 16px;
+}
+
+.controls input {
+    width: 300px;
+}
+
+
+/* Product Grid */
+
+.products {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(240px, 1fr));
+
+    gap: 25px;
+}
+
+
+/* Product Card */
+
+.product-card {
+    background-color: white;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.08);
+
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+
+/* Product Image */
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+
+    object-fit: cover;
+}
+
+
+/* Product Information */
+
+.product-info {
+    padding: 20px;
+}
+
+.product-info h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.category {
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.price {
+    color: #ff4d00;
+
+    font-size: 21px;
+    font-weight: bold;
+
+    margin-bottom: 15px;
+}
+
+
+/* Add Button */
+
+.add-btn {
+    width: 100%;
+
+    padding: 12px;
+
+    border: none;
+    border-radius: 5px;
+
+    background-color: #111;
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 15px;
+}
+
+.add-btn:hover {
+    background-color: #ff4d00;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about {
+    background-color: #111;
+    color: white;
+
+    text-align: center;
+
+    padding: 70px 20px;
+}
+
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+
+    color: #ccc;
+
+    line-height: 1.7;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #000;
+    color: #aaa;
+
+    text-align: center;
+
+    padding: 20px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 0 20px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .hero {
+        padding: 40px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .controls {
+        flex-direction: column;
+    }
+
+    .controls input {
+        width: 100%;
+    }
+}
+

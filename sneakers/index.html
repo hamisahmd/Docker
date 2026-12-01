@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SneakerHub - Sneaker Store</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Sneaker<span>Hub</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Sneakers</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="cart">
+            🛒 Cart <span id="cart-count">0</span>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Step Into Your Style</h1>
+            <p>Discover the latest sneakers designed for comfort and style.</p>
+            <a href="#products" class="shop-btn">Shop Now</a>
+        </div>
+    </section>
+
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+
+        <h2>Featured Sneakers</h2>
+
+        <!-- Search and Filter -->
+        <div class="controls">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search sneakers..."
+            >
+
+            <select id="category">
+                <option value="all">All Categories</option>
+                <option value="running">Running</option>
+                <option value="casual">Casual</option>
+                <option value="basketball">Basketball</option>
+            </select>
+
+        </div>
+
+
+        <!-- Product Container -->
+        <div class="products" id="product-container">
+
+            <!-- Product 1 -->
+            <div class="product-card" data-category="running">
+
+                <img
+                    src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
+                    alt="Red Running Sneaker"
+                >
+
+                <div class="product-info">
+                    <h3>Red Runner</h3>
+                    <p class="category">Running</p>
+                    <p class="price">$89.99</p>
+
+                    <button
+                        class="add-btn"
+                        onclick="addToCart('Red Runner', 89.99)"
+                    >
+                        Add to Cart
+                    </button>
+                </div>
+
+            </div>
+
+
+            <!-- Product 2 -->
+            <div class="product-card" data-category="casual">
+
+                <img
+                    src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=600&q=80"
+                    alt="White Casual Sneaker"
+                >
+
+                <div class="product-info">
+                    <h3>Classic White</h3>
+                    <p class="category">Casual</p>
+                    <p class="price">$74.99</p>
+
+                    <button
+                        class="add-btn"
+                        onclick="addToCart('Classic White', 74.99)"
+                    >
+                        Add to Cart
+                    </button>
+                </div>
+
+            </div>
+
+
+            <!-- Product 3 -->
+            <div class="product-card" data-category="basketball">
+
+                <img
+                    src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=600&q=80"
+                    alt="Basketball Sneaker"
+                >
+
+                <div class="product-info">
+                    <h3>Air Dunk</h3>
+                    <p class="category">Basketball</p>
+                    <p class="price">$119.99</p>
+
+                    <button
+                        class="add-btn"
+                        onclick="addToCart('Air Dunk', 119.99)"
+                    >
+                        Add to Cart
+                    </button>
+                </div>
+
+            </div>
+
+
+            <!-- Product 4 -->
+            <div class="product-card" data-category="running">
+
+                <img
+                    src="https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?auto=format&fit=crop&w=600&q=80"
+                    alt="Blue Running Sneaker"
+                >
+
+                <div class="product-info">
+                    <h3>Blue Speed</h3>
+                    <p class="category">Running</p>
+                    <p class="price">$99.99</p>
+
+                    <button
+                        class="add-btn"
+                        onclick="addToCart('Blue Speed', 99.99)"
+                    >
+                        Add to Cart
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <h2>About SneakerHub</h2>
+
+        <p>
+            We bring you stylish and comfortable sneakers for running,
+            basketball, casual wear and everyday adventures.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 SneakerHub. All rights reserved.</p>
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
